@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ed">
+  <title>ARTNESE Studio — Little things to make</title>
+  <meta name="description" content="Playful digital downloads for creative days — coloring books, worksheets, templates and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement">A little creativity goes a long way ✦ Instant digital downloads coming soon</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ARTNESE Studio home">
+      <span class="brand-mark">a<span>✳</span></span>
+      <span><strong>ARTNESE</strong><small>STUDIO · DIGITAL GOODS</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#about">Our little studio</a><a href="#faq">FAQ</a>
+    </nav>
+    <button class="cart-button" id="cart-open" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✷</span> MAKE ROOM FOR PLAY</div>
+        <h1>Little things to<br><em>make big magic.</em></h1>
+        <p>Thoughtful printables and creative downloads for curious minds, happy classrooms and cozy afternoons.</p>
+        <a class="primary-button" href="#shop">Explore the shop <span>↗</span></a>
+        <div class="hero-note"><span class="sparkle">✦</span> Made with a whole lot of heart in Sabah.</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative illustration of creative stationery">
+        <div class="sun"></div><div class="blob blob-pink"></div><div class="blob blob-blue"></div>
+        <div class="paper paper-back"><span>CREATE</span><b>✿</b></div>
+        <div class="paper paper-front"><div class="paper-top">A LITTLE NOTE</div><div class="doodle-face">☺</div><strong>Make<br>something<br>wonderful.</strong><div class="paper-stars">✦　✳　✦</div></div>
+        <div class="pencil">✎</div><div class="flower">✿</div>
+        <div class="art-caption">IDEAS BLOOM HERE</div>
+      </div>
+      <div class="hero-sticker">DOWNLOAD<br> & CREATE <span>♥</span></div>
+    </section>
+
+    <section class="trust-strip">
+      <div>✦ INSTANT ACCESS <small>Digital products</small></div><div>♡ MADE FOR CREATIVITY <small>Thoughtful resources</small></div><div>✿ CREATE ANYWHERE <small>Print or use digitally</small></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE GOOD STUFF</div><h2>Find your next <em>happy thing.</em></h2></div>
+        <p>Pick a little project, download your files<br>and let the fun begin.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="All">All goodies</button>
+        <button class="filter" data-filter="Coloring Books">Coloring books</button>
+        <button class="filter" data-filter="Educational Worksheets">Worksheets</button>
+        <button class="filter" data-filter="Canva Templates">Canva templates</button>
+        <button class="filter" data-filter="Digital Planners">Planners</button>
+        <button class="filter" data-filter="Art Activity Packs">Art activity packs</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-illustration"><div class="about-circle">ART<br><span>✿</span><br>PLAY</div><div class="about-scribble">✳</div></div>
+      <div><div class="eyebrow">A NOTE FROM OUR STUDIO</div><h2>For the makers,<br><em>dreamers & doodlers.</em></h2><p>ARTNESE Studio is a little corner for creativity. We make cheerful digital resources that bring color to learning, play and everyday life.</p><a href="#shop" class="text-link">Come have a look <span>→</span></a></div>
+    </section>
+
+    <section class="newsletter" id="faq">
+      <div><div class="eyebrow">GOOD TO KNOW</div><h2>Digital goodies, <em>delivered simply.</em></h2></div>
+      <div class="faq-list">
+        <details><summary>How do digital downloads work?</summary><p>After checkout is connected and payment is confirmed, your download link will be sent to the email address you provide.</p></details>
+        <details><summary>Will I receive a physical item?</summary><p>No. Products in this shop are digital files. Nothing will be shipped.</p></details>
+        <details><summary>Can I print the files?</summary><p>Printing instructions and permitted personal or classroom use will be listed on each product page.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">a<span>✳</span></span><span><strong>ARTNESE</strong><small>STUDIO · DIGITAL GOODS</small></span></a><p>Make a little mess. Make something lovely. ✿</p><small>© <span id="year"></span> ARTNESE Studio. All rights reserved.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><h3>Your little bag <span>♡</span></h3><button id="cart-close" aria-label="Close bag">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is waiting for something lovely. ✿</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cart-total">RM0.00</strong></div><button class="primary-button checkout-button" id="checkout">Continue to checkout <span>→</span></button><small>Demo storefront: checkout activates after payment setup.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/script.js"></script>
+</body>
+</html>
